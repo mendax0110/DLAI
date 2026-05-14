@@ -1,0 +1,10 @@
+{
+  "$schema": "https://typedoc.org/schema.json",
+  "entryPoints": ["src/main.tsx"],
+  "out": "../docs/_build/typedoc",
+  "name": "DLAI Frontend",
+  "readme": "none",
+  "tsconfig": "tsconfig.json",
+  "exclude": ["**/node_modules/**", "**/dist/**"],
+  "excludeExternals": true
+}
